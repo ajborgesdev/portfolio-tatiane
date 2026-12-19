@@ -35,7 +35,39 @@ A proposta é funcionar como uma apresentação digital, facilitando o acesso de
 ├── style.css
 ├── script.js
 └── imgs/
-    └── imagens utilizadas no projeto
+    └── banner-readme.png
+        └──colorama-img.jpg
+        └──elseve-img.jpg
+        └──estrela.ico
+        └──eudora-img.jpg
+        └──folha-rose.jpg
+        └──foto-hero-darkmode.png
+        └──foto-hero.png
+        └──foto-tati1.jpeg
+        └──foto-tati2.jpeg
+        └──foto-tati3.jpeg
+        └──foto-tati4.jpeg
+        └──garnier-img.jpg
+        └──kosmos-favicon.png
+        └──maquiagem.png
+        └──pinceis-rose.jpg
+        └──pinceis.jpg
+        └──star-logo-branca.png
+        └──star-logo-preta.png
+        └──tablet-rose.jpg
+        └──tema-claro-escuro.png
+        └──tema-claro.png
+        └──tema-escuro.png
+        └──tim-img.jpg
+        └──vestido.png
+        └──video.png
+└── videos/
+        └──colorama.mp4
+        └──elseve.mp4
+        └──eudora.mp4
+        └──garnier-serum.mp4
+        └──garnier.mp4
+        └──tim.mp4
 ```
 
 ## 🌐 Acesso ao projeto
