@@ -288,3 +288,36 @@ cards.forEach((card, index) => {
   cards.forEach((card) => observador.observe(card));
 })();
 
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener('click', () => {
+
+        const menuAberto = navLinks.classList.toggle('active');
+
+        menuToggle.classList.toggle('active', menuAberto);
+        menuToggle.classList.toggle('not-active', !menuAberto);
+
+        menuToggle.setAttribute('aria-expanded', menuAberto);
+        menuToggle.setAttribute(
+            'aria-label',
+            menuAberto ? 'Fechar menu' : 'Abrir menu'
+        );
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+            navLinks.classList.remove('active');
+
+            menuToggle.classList.remove('active');
+            menuToggle.classList.add('not-active');
+
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+        });
+    });
+}
