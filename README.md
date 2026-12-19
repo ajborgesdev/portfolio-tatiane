@@ -1,0 +1,51 @@
+# Tatiane Silva | Portfólio
+
+![Foto do projeto](imgs/banner-readm.png)
+
+Portfólio digital desenvolvido para apresentar a presença, identidade e trabalhos da criadora de conteúdo Tatiane Silva.
+
+O projeto foi desenvolvido com foco em uma experiência visual elegante, moderna e responsiva, valorizando a identidade da criadora e suas colaborações com marcas.
+
+## ✨ Sobre o projeto
+
+O site reúne informações sobre a criadora de conteúdo, parcerias realizadas, resultados nas redes sociais e canais de contato profissional.
+
+A proposta é funcionar como uma apresentação digital, facilitando o acesso de marcas e empresas interessadas em conhecer seu trabalho e estabelecer parcerias.
+
+## 🚀 Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎨 Funcionalidades
+
+- Layout responsivo para diferentes tamanhos de tela.
+- Modo claro e modo escuro.
+- Menu de navegação com versão mobile.
+- Carrossel para apresentação de trabalhos e parcerias.
+- Animações e efeitos visuais.
+- Seções de apresentação, resultados e contato.
+
+## 📁 Estrutura do projeto
+
+```text
+/
+├── index.html
+├── style.css
+├── script.js
+└── imgs/
+    └── imagens utilizadas no projeto
+```
+
+## 🌐 Acesso ao projeto
+
+[Visite o portfólio](INSIRA_AQUI_O_LINK_DO_SITE)
+
+## 👩‍💻 Desenvolvimento
+
+Projeto desenvolvido para Tatiane Silva, com o objetivo de construir uma presença digital profissional e apresentar seu trabalho como criadora de conteúdo.
+
+---
+
+© 2026 Tatiane Silva. Todos os direitos reservados.
