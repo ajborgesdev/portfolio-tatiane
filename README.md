@@ -1,6 +1,6 @@
 # Tatiane Silva | Portfólio
 
-![Foto do projeto](imgs/banner-readm.png)
+![Foto do projeto](imgs/banner-readme.png)
 
 Portfólio digital desenvolvido para apresentar a presença, identidade e trabalhos da criadora de conteúdo Tatiane Silva.
 
