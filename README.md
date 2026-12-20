@@ -34,8 +34,37 @@ A proposta é funcionar como uma apresentação digital, facilitando o acesso de
 ├── index.html
 ├── style.css
 ├── script.js
+└── fonts/
+        └──InriaSerif-Bold.ttf
+        └──InriaSerif-BoldItalic.ttf
+        └──InriaSerif-Italic.ttf
+        └──InriaSerif-Light.ttf
+        └──InriaSerif-LightItalic.ttf
+        └──InriaSerif-Regular.ttf
+        └──MrsSaintDelafield-Regular.ttf
+        └──NotoSerifDisplay-Italic-VariableFont_wdth,wght.ttf
+        └──NotoSerifDisplay-VariableFont_wdth,wght.ttf
+        └──OFL.txt
+        └──Quicksand-VariableFont_wght.ttf
+        └──README.txt
+        └──Sarabun-Bold.ttf
+        └──Sarabun-BoldItalic.ttf
+        └──Sarabun-ExtraBold.ttf
+        └──Sarabun-ExtraBoldItalic.ttf
+        └──Sarabun-ExtraLight.ttf
+        └──Sarabun-ExtraLightItalic.ttf
+        └──Sarabun-Italic.ttf
+        └──Sarabun-Light.ttf
+        └──Sarabun-LightItalic.ttf
+        └──Sarabun-Medium.ttf
+        └──Sarabun-MediumItalic.ttf
+        └──Sarabun-Regular.ttf
+        └──Sarabun-SemiBold.ttf
+        └──Sarabun-SemiBoldItalic.ttf
+        └──Sarabun-Thin.ttf
+        └──Sarabun-ThinItalic.ttf
 └── imgs/
-    └── banner-readme.png
+        └── banner-readme.png
         └──colorama-img.jpg
         └──elseve-img.jpg
         └──estrela.ico
